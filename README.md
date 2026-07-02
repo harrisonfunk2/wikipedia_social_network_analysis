@@ -1,2 +1,9 @@
-# wikipedia_social_network_analysis
+# Wikipedia Social Network Analysis
 A social network analysis on Wikipedia Hyperlinks starting from the UCSB Wikipedia page
+
+Repository files:
+| Path | Purpose |
+|---|---|
+| `wiki_scrape.py` | MediaWiki API crawler and status reporting |
+| `spark_job.py` | PySpark preprocessing and network analysis |
+| `writeup.pdf` | Report source, figures, build script, and PDF |
