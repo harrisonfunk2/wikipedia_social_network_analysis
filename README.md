@@ -1,5 +1,5 @@
 # Wikipedia Social Network Analysis
-A social network analysis on Wikipedia Hyperlinks starting from the UCSB Wikipedia page
+A social network analysis on Wikipedia Hyperlinks starting from the UCSB Wikipedia page. Used a Raspberry Pi for data collection and Google Cloud w/ Spark for analysis.
 
 Repository files:
 | Path | Purpose |
